@@ -25,4 +25,38 @@ A list of the language models implemented (or to be implemented) in this reposit
   </tr>
 </table>
 
-## To be implemented
+## To implement
+
+<table>
+  <tr><th>Name</th><th>Description</th><th>Paper</th></tr>
+  <tr>
+    <td>Gal</td>
+    <td> &nbsp;
+    </td>
+    <td><a href="http://papers.nips.cc/paper/6241-a-theoretically-grounded-application-of-dropout-in-recurrent-neural-networks.pdf">A theoretically grounded application of dropout in recurrent neural networks (Gal and Ghahramani, 2016)</a></td>
+  </tr>
+  <tr>
+    <td>Inan</td>
+    <td>
+      A "framework", that argues that the traditional classification framework is not a good fit for LM and proposes two improvements:
+      <ol>
+        <li><em>Augmented loss (AL)</em>: augments KL with distances between words</li>
+        <li><em>Weight tying (RE)</em>: as in Press&Wolf</li>
+      </ol>
+    </td>
+    <td><a href="https://arxiv.org/abs/1611.01462">Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling (Inan et al. 2017)</a></td>
+  </tr>
+  <tr>
+    <td>Zilly</td>
+    <td>
+      Introduces <em>Recurrent Highway Networks (RHN)</em>.
+    </td>
+    <td><a href="https://arxiv.org/abs/1607.03474">Recurrent Highway Networks (Zilly et al. 2017)</a></td>
+  </tr>
+  <tr>
+    <td>Melis</td>
+    <td>&nbsp;
+    </td>
+    <td><a href="https://arxiv.org/abs/1707.05589">On the State of the Art of Evaluation in Neural Language Models (Melis et al. 2017)</a></td>
+  </tr>
+</table>
