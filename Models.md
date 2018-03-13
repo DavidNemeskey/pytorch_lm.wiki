@@ -30,10 +30,28 @@ A list of the language models implemented (or to be implemented) in this reposit
 <table>
   <tr><th>Name</th><th>Description</th><th>Paper</th></tr>
   <tr>
+    <td>Moon</td>
+    <td>Everybody says this is crap, so I might not implement it. Per-sequence DO on the states.
+    </td>
+    <td><a href="https://pdfs.semanticscholar.org/4a5e/68033940785468cbe34bd6249106c311acfb.pdf">Rnndrop: A novel dropout for rnns in asr (Moon et al., 2015)</a></td>
+  </tr>
+  <tr>
     <td>Gal</td>
-    <td> &nbsp;
+    <td>Based on Bayesian variational inference. DO on the previous state and the input with the same mask for the whole sequence. At evaluation time, the matrices can be averaged (i.e. weight scale, like regular DO) or a MC can be run.
     </td>
     <td><a href="http://papers.nips.cc/paper/6241-a-theoretically-grounded-application-of-dropout-in-recurrent-neural-networks.pdf">A theoretically grounded application of dropout in recurrent neural networks (Gal and Ghahramani, 2016)</a></td>
+  </tr>
+  <tr>
+    <td>Semeniuta</td>
+    <td>Interprets Moon and Gal with easy-to-understand figures. DO after the update gate.
+    </td>
+    <td><a href="http://www.aclweb.org/anthology/C16-1165">Recurrent Dropout without Memory Loss (Semeniuta et al., 2016)</a></td>
+  </tr>
+  <tr>
+    <td>ZoneOut</td>
+    <td> &nbsp;
+    </td>
+    <td><a href="https://openreview.net/pdf?id=rJqBEPcxe">Zoneout: Regularizing rnns by randomly preserving hidden activations (Krueger et al., 2017)</a></td>
   </tr>
   <tr>
     <td>Inan</td>
