@@ -23,15 +23,9 @@ A list of the language models implemented (or to be implemented) in this reposit
     </td>
     <td><a href="http://www.aclweb.org/anthology/E17-2025">Using the Output Embedding to Improve Language Models (Press and Wolf, 2017)</a></td>
   </tr>
-</table>
-
-## To implement
-
-<table>
-  <tr><th>Name</th><th>Description</th><th>Paper</th></tr>
   <tr>
     <td>Moon</td>
-    <td>Everybody says this is crap, so I might not implement it. Per-sequence DO on the states.
+    <td>Implemented, but not evaluated.
     </td>
     <td><a href="https://pdfs.semanticscholar.org/4a5e/68033940785468cbe34bd6249106c311acfb.pdf">Rnndrop: A novel dropout for rnns in asr (Moon et al., 2015)</a></td>
   </tr>
@@ -48,6 +42,20 @@ A list of the language models implemented (or to be implemented) in this reposit
     <td><a href="http://www.aclweb.org/anthology/C16-1165">Recurrent Dropout without Memory Loss (Semeniuta et al., 2016)</a></td>
   </tr>
   <tr>
+    <td>Zilly</td>
+    <td>
+      Introduces <em>Recurrent Highway Networks (RHN). Fiddly and takes forever to train.</em>.
+    </td>
+    <td><a href="https://arxiv.org/abs/1607.03474">Recurrent Highway Networks (Zilly et al. 2017)</a></td>
+  </tr>
+
+</table>
+
+## To implement
+
+<table>
+  <tr><th>Name</th><th>Description</th><th>Paper</th></tr>
+  <tr>
     <td>ZoneOut</td>
     <td> &nbsp;
     </td>
@@ -63,13 +71,6 @@ A list of the language models implemented (or to be implemented) in this reposit
       </ol>
     </td>
     <td><a href="https://arxiv.org/abs/1611.01462">Tying Word Vectors and Word Classifiers: A Loss Framework for Language Modeling (Inan et al. 2017)</a></td>
-  </tr>
-  <tr>
-    <td>Zilly</td>
-    <td>
-      Introduces <em>Recurrent Highway Networks (RHN)</em>.
-    </td>
-    <td><a href="https://arxiv.org/abs/1607.03474">Recurrent Highway Networks (Zilly et al. 2017)</a></td>
   </tr>
   <tr>
     <td>Melis</td>
